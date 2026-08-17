@@ -108,16 +108,16 @@ The strict rule retained high precision and generated only 96 false positives wh
 
 ## Business Recommendation
 
-Use the strict combined rule as the initial strategy for manual transaction review. The rule flags transfers and transactions where a single-use customer-device combination overlaps with a customer associated with four or more devices.
+Used the strict combined rule as the initial strategy for manual transaction review. The rule flags transfers and transactions where a single-use customer-device combination overlaps with a customer associated with four or more devices.
 
 This approach achieved 84.47% precision and captured $21,459.53 in fraudulent transaction value while limiting legitimate transactions sent for review to 96. The broader rule captured only 3.47 percentage points more fraudulent value but created 17,125 additional false positives.
 
-Account-takeover cases should also receive elevated review priority because they generated the greatest financial exposure despite representing a smaller share of fraud cases.
+Account-takeover cases should also received elevated review priority because they generated the greatest financial exposure despite representing a smaller share of fraud cases.
 
 ## Limitations
 
 * The dataset is synthetic and may not reproduce the full complexity of real banking behavior.
-* Fraud patterns were intentionally embedded and may appear more pronounced than they would in production data.
+* Fraud patterns were intentionally embedded, and may appear more pronounced than they would in production data.
 * All transactions are denominated in USD.
 * Merchant coordinates are randomized and do not represent actual merchant locations.
 * All 80 transfer transactions were labeled as fraudulent, indicating a dataset-specific pattern.
